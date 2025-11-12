@@ -1,0 +1,14 @@
+C:\Users\user\Desktop\Workshop_3\Task2_NullOperations\Task2_NullOperations\bin\Debug\net8.0\Task2_NullOperations.exe
+C:\Users\user\Desktop\Workshop_3\Task2_NullOperations\Task2_NullOperations\bin\Debug\net8.0\Task2_NullOperations.deps.json
+C:\Users\user\Desktop\Workshop_3\Task2_NullOperations\Task2_NullOperations\bin\Debug\net8.0\Task2_NullOperations.runtimeconfig.json
+C:\Users\user\Desktop\Workshop_3\Task2_NullOperations\Task2_NullOperations\bin\Debug\net8.0\Task2_NullOperations.dll
+C:\Users\user\Desktop\Workshop_3\Task2_NullOperations\Task2_NullOperations\bin\Debug\net8.0\Task2_NullOperations.pdb
+C:\Users\user\Desktop\Workshop_3\Task2_NullOperations\Task2_NullOperations\obj\Debug\net8.0\Task2_NullOperations.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Desktop\Workshop_3\Task2_NullOperations\Task2_NullOperations\obj\Debug\net8.0\Task2_NullOperations.AssemblyInfoInputs.cache
+C:\Users\user\Desktop\Workshop_3\Task2_NullOperations\Task2_NullOperations\obj\Debug\net8.0\Task2_NullOperations.AssemblyInfo.cs
+C:\Users\user\Desktop\Workshop_3\Task2_NullOperations\Task2_NullOperations\obj\Debug\net8.0\Task2_NullOperations.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\Workshop_3\Task2_NullOperations\Task2_NullOperations\obj\Debug\net8.0\Task2_NullOperations.dll
+C:\Users\user\Desktop\Workshop_3\Task2_NullOperations\Task2_NullOperations\obj\Debug\net8.0\refint\Task2_NullOperations.dll
+C:\Users\user\Desktop\Workshop_3\Task2_NullOperations\Task2_NullOperations\obj\Debug\net8.0\Task2_NullOperations.pdb
+C:\Users\user\Desktop\Workshop_3\Task2_NullOperations\Task2_NullOperations\obj\Debug\net8.0\Task2_NullOperations.genruntimeconfig.cache
+C:\Users\user\Desktop\Workshop_3\Task2_NullOperations\Task2_NullOperations\obj\Debug\net8.0\ref\Task2_NullOperations.dll

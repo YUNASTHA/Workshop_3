@@ -1,0 +1,14 @@
+C:\Users\user\Desktop\Workshop_3\Task1_Operators\Task1_Operators\bin\Debug\net8.0\Task1_Operators.exe
+C:\Users\user\Desktop\Workshop_3\Task1_Operators\Task1_Operators\bin\Debug\net8.0\Task1_Operators.deps.json
+C:\Users\user\Desktop\Workshop_3\Task1_Operators\Task1_Operators\bin\Debug\net8.0\Task1_Operators.runtimeconfig.json
+C:\Users\user\Desktop\Workshop_3\Task1_Operators\Task1_Operators\bin\Debug\net8.0\Task1_Operators.dll
+C:\Users\user\Desktop\Workshop_3\Task1_Operators\Task1_Operators\bin\Debug\net8.0\Task1_Operators.pdb
+C:\Users\user\Desktop\Workshop_3\Task1_Operators\Task1_Operators\obj\Debug\net8.0\Task1_Operators.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Desktop\Workshop_3\Task1_Operators\Task1_Operators\obj\Debug\net8.0\Task1_Operators.AssemblyInfoInputs.cache
+C:\Users\user\Desktop\Workshop_3\Task1_Operators\Task1_Operators\obj\Debug\net8.0\Task1_Operators.AssemblyInfo.cs
+C:\Users\user\Desktop\Workshop_3\Task1_Operators\Task1_Operators\obj\Debug\net8.0\Task1_Operators.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\Workshop_3\Task1_Operators\Task1_Operators\obj\Debug\net8.0\Task1_Operators.dll
+C:\Users\user\Desktop\Workshop_3\Task1_Operators\Task1_Operators\obj\Debug\net8.0\refint\Task1_Operators.dll
+C:\Users\user\Desktop\Workshop_3\Task1_Operators\Task1_Operators\obj\Debug\net8.0\Task1_Operators.pdb
+C:\Users\user\Desktop\Workshop_3\Task1_Operators\Task1_Operators\obj\Debug\net8.0\Task1_Operators.genruntimeconfig.cache
+C:\Users\user\Desktop\Workshop_3\Task1_Operators\Task1_Operators\obj\Debug\net8.0\ref\Task1_Operators.dll

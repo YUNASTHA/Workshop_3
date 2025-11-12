@@ -1,0 +1,14 @@
+C:\Users\user\Desktop\Workshop_3\Task5_Loops\Task5_Loops\bin\Debug\net8.0\Task5_Loops.exe
+C:\Users\user\Desktop\Workshop_3\Task5_Loops\Task5_Loops\bin\Debug\net8.0\Task5_Loops.deps.json
+C:\Users\user\Desktop\Workshop_3\Task5_Loops\Task5_Loops\bin\Debug\net8.0\Task5_Loops.runtimeconfig.json
+C:\Users\user\Desktop\Workshop_3\Task5_Loops\Task5_Loops\bin\Debug\net8.0\Task5_Loops.dll
+C:\Users\user\Desktop\Workshop_3\Task5_Loops\Task5_Loops\bin\Debug\net8.0\Task5_Loops.pdb
+C:\Users\user\Desktop\Workshop_3\Task5_Loops\Task5_Loops\obj\Debug\net8.0\Task5_Loops.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Desktop\Workshop_3\Task5_Loops\Task5_Loops\obj\Debug\net8.0\Task5_Loops.AssemblyInfoInputs.cache
+C:\Users\user\Desktop\Workshop_3\Task5_Loops\Task5_Loops\obj\Debug\net8.0\Task5_Loops.AssemblyInfo.cs
+C:\Users\user\Desktop\Workshop_3\Task5_Loops\Task5_Loops\obj\Debug\net8.0\Task5_Loops.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\Workshop_3\Task5_Loops\Task5_Loops\obj\Debug\net8.0\Task5_Loops.dll
+C:\Users\user\Desktop\Workshop_3\Task5_Loops\Task5_Loops\obj\Debug\net8.0\refint\Task5_Loops.dll
+C:\Users\user\Desktop\Workshop_3\Task5_Loops\Task5_Loops\obj\Debug\net8.0\Task5_Loops.pdb
+C:\Users\user\Desktop\Workshop_3\Task5_Loops\Task5_Loops\obj\Debug\net8.0\Task5_Loops.genruntimeconfig.cache
+C:\Users\user\Desktop\Workshop_3\Task5_Loops\Task5_Loops\obj\Debug\net8.0\ref\Task5_Loops.dll

@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\user\\Desktop\\Workshop_3\\Task6_Try_Catch_Finally\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A0EB76A0-5232-44B2-905F-7FDCD5F8ACD6}|Task6_Try_Catch_Finally\\Task6_Try_Catch_Finally.csproj|c:\\users\\user\\desktop\\workshop_3\\task6_try_catch_finally\\task6_try_catch_finally\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A0EB76A0-5232-44B2-905F-7FDCD5F8ACD6}|Task6_Try_Catch_Finally\\Task6_Try_Catch_Finally.csproj|solutionrelative:task6_try_catch_finally\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Workshop_3\\Task6_Try_Catch_Finally\\Task6_Try_Catch_Finally\\Program.cs",
+              "RelativeDocumentMoniker": "Task6_Try_Catch_Finally\\Program.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\Workshop_3\\Task6_Try_Catch_Finally\\Task6_Try_Catch_Finally\\Program.cs",
+              "RelativeToolTip": "Task6_Try_Catch_Finally\\Program.cs",
+              "ViewState": "AgIAABkAAACAZmZmZiYowBsAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T14:38:35.631Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
